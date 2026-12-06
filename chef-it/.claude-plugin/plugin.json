@@ -1,7 +1,7 @@
 {
   "name": "chef-it",
   "description": "A kitchen creative. Show or list what is in your kitchen, say how you want to cook, and get one creative meal built around your taste. Learns your spice level, how adventurous you are, your allergies and your dislikes the first time, then reuses them.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Adaugo Akaluso"
   },

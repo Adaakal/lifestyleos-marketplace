@@ -56,13 +56,13 @@ Clip Cutter has one spot (your burn-in box color and font) and Carousel Builder 
 ### chef-it
 
 Chef It is a kitchen creative. You tell it what is in your kitchen, by typing a list or
-sending photos of the fridge, pantry or counter. You tell it how you want to cook: air
+sending photos or a short video of the fridge, pantry or counter. You tell it how you want to cook: air
 fryer, one pan, grill, slow cooker, oven, no-cook, anything. It invents one meal you can
 make right now, with amounts, times and a doneness cue for every step.
 
 The first time you use it, it asks seven quick questions: how spicy you like it, how
 adventurous you are, allergies, how you eat, foods you won't touch, flavors you love, and
-your kitchen reality (skill, time, how many people). It turns your answers into a short
+your kitchen reality (how confident you are, how much work you want a meal to be, and who you usually feed). It turns your answers into a short
 taste card and cooks from that card from then on. Nothing needs editing before you use it.
 The intake is the setup.
 
@@ -84,7 +84,12 @@ into a system prompt or a project. It is plain English.
 
 What it does every time:
 
-- **Reads photos carefully.** It names what it can see, says what it is unsure of, and never invents an ingredient.
+- **Asks for your time on each run**, because a slow cooker day and an air fryer night are different.
+- **Writes steps for your actual appliance.** If your "crock pot" is an Instant Pot, you get Instant Pot buttons.
+- **Keeps "easy" easy.** If you said as easy as possible, nothing gets trimmed, cubed or grated unless the dish needs it.
+- **Sizes the meal to the ingredients** and tells you how many servings it makes.
+- **Reissues the full recipe when anything changes**, so there is only one version to cook from.
+- **Reads photos and video carefully.** It names what it can see, says what it is unsure of, and never invents an ingredient.
 - **Checks your allergies first**, including where allergens hide (wheat in soy sauce, fish in Worcestershire, nuts in pesto). If something in your kitchen conflicts with your card, it leaves it out and tells you.
 - **Gives one meal**, never a menu to choose from.
 - **Does not send you shopping.** It assumes only salt, pepper, cooking oil and water.
