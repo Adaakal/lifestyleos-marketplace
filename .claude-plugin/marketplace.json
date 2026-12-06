@@ -11,8 +11,8 @@
       "description": "Turn one recording into research-validated clip packages, rendered cuts, and carousels."
     },
     {
-      "name": "sheffield",
-      "source": "./sheffield",
+      "name": "chef-it",
+      "source": "./chef-it",
       "description": "List or photograph what is in your kitchen, name a cooking method, get one creative meal that fits your taste."
     }
   ]

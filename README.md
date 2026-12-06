@@ -10,7 +10,7 @@ In Claude Code:
 ```
 /plugin marketplace add https://github.com/Adaakal/lifestyleos-marketplace
 /plugin install content-repurposer@lifestyleos-marketplace
-/plugin install sheffield@lifestyleos-marketplace
+/plugin install chef-it@lifestyleos-marketplace
 ```
 
 ## Plugins
@@ -53,9 +53,9 @@ marked spots:
 
 Clip Cutter has one spot (your burn-in box color and font) and Carousel Builder has two (your Canva template ID and your byline), each marked `CUSTOMIZE THIS`.
 
-### sheffield
+### chef-it
 
-Sheffield is a kitchen creative. You tell it what is in your kitchen, by typing a list or
+Chef It is a kitchen creative. You tell it what is in your kitchen, by typing a list or
 sending photos of the fridge, pantry or counter. You tell it how you want to cook: air
 fryer, one pan, grill, slow cooker, oven, no-cook, anything. It invents one meal you can
 make right now, with amounts, times and a doneness cue for every step.
@@ -67,17 +67,17 @@ taste card and cooks from that card from then on. Nothing needs editing before y
 The intake is the setup.
 
 **Use it in the Claude app (claude.ai, desktop or mobile).** Download
-`sheffield/skills/sheffield/SKILL.md` and upload it as a skill under Settings →
-Capabilities → Skills. Then say "Sheffield" and send your ingredients.
+`chef-it/skills/chef-it/SKILL.md` and upload it as a skill under Settings →
+Capabilities → Skills. Then say "Chef It" and send your ingredients.
 
 **Use it in Claude Code.**
 
 ```
 /plugin marketplace add https://github.com/Adaakal/lifestyleos-marketplace
-/plugin install sheffield@lifestyleos-marketplace
+/plugin install chef-it@lifestyleos-marketplace
 ```
 
-Then `/sheffield:sheffield`, or just send ingredients and a cooking method.
+Then `/chef-it:chef-it`, or just send ingredients and a cooking method.
 
 **Use it with any other AI tool.** Paste everything below the top block of `SKILL.md`
 into a system prompt or a project. It is plain English.
@@ -97,7 +97,7 @@ A sample run (an illustration of the output, with a made-up taste card):
 >
 > **Smoky hot-honey chicken with crisp sweet potato and lime yogurt.** Sticky, spicy chicken against a cold, sharp yogurt, with sweet potato that goes crisp at the edges. Paprika and cayenne go on the chicken before it cooks, honey goes on in the last 3 minutes so it glazes without burning, lime zest and juice go into the yogurt, and the spinach wilts in the hot basket for 1 minute at the end. Chicken is done at 165°F / 74°C.
 
-Sheffield is for making dinner. It follows what you tell it to avoid, and it is not medical
+Chef It is for making dinner. It follows what you tell it to avoid, and it is not medical
 or nutrition advice.
 
 ## Using content-repurposer outside Claude Code
@@ -148,9 +148,9 @@ lifestyleos-marketplace/
 │       ├── content-reverse-engineer/
 │       ├── clip-cutter/              ← SKILL.md + scripts/clipcut.py
 │       └── carousel-builder/
-├── sheffield/                        ← a plugin
+├── chef-it/                        ← a plugin
 │   ├── .claude-plugin/plugin.json
-│   └── skills/sheffield/SKILL.md
+│   └── skills/chef-it/SKILL.md
 ├── artifacts/                        ← shared non-plugin assets
 ├── NAMING.md                         ← naming conventions
 └── LICENSE
