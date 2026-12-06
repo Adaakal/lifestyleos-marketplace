@@ -10,6 +10,7 @@ In Claude Code:
 ```
 /plugin marketplace add https://github.com/Adaakal/lifestyleos-marketplace
 /plugin install content-repurposer@lifestyleos-marketplace
+/plugin install sheffield@lifestyleos-marketplace
 ```
 
 ## Plugins
@@ -52,7 +53,54 @@ marked spots:
 
 Clip Cutter has one spot (your burn-in box color and font) and Carousel Builder has two (your Canva template ID and your byline), each marked `CUSTOMIZE THIS`.
 
-## Using it outside Claude Code
+### sheffield
+
+Sheffield is a kitchen creative. You tell it what is in your kitchen, by typing a list or
+sending photos of the fridge, pantry or counter. You tell it how you want to cook: air
+fryer, one pan, grill, slow cooker, oven, no-cook, anything. It invents one meal you can
+make right now, with amounts, times and a doneness cue for every step.
+
+The first time you use it, it asks seven quick questions: how spicy you like it, how
+adventurous you are, allergies, how you eat, foods you won't touch, flavors you love, and
+your kitchen reality (skill, time, how many people). It turns your answers into a short
+taste card and cooks from that card from then on. Nothing needs editing before you use it.
+The intake is the setup.
+
+**Use it in the Claude app (claude.ai, desktop or mobile).** Download
+`sheffield/skills/sheffield/SKILL.md` and upload it as a skill under Settings →
+Capabilities → Skills. Then say "Sheffield" and send your ingredients.
+
+**Use it in Claude Code.**
+
+```
+/plugin marketplace add https://github.com/Adaakal/lifestyleos-marketplace
+/plugin install sheffield@lifestyleos-marketplace
+```
+
+Then `/sheffield:sheffield`, or just send ingredients and a cooking method.
+
+**Use it with any other AI tool.** Paste everything below the top block of `SKILL.md`
+into a system prompt or a project. It is plain English.
+
+What it does every time:
+
+- **Reads photos carefully.** It names what it can see, says what it is unsure of, and never invents an ingredient.
+- **Checks your allergies first**, including where allergens hide (wheat in soy sauce, fish in Worcestershire, nuts in pesto). If something in your kitchen conflicts with your card, it leaves it out and tells you.
+- **Gives one meal**, never a menu to choose from.
+- **Does not send you shopping.** It assumes only salt, pepper, cooking oil and water.
+- **Gives safe cooking temperatures** when the meal has meat, poultry, fish or eggs.
+
+A sample run (an illustration of the output, with a made-up taste card):
+
+> Taste card: spicy, surprise me, never shellfish, no pork, no mushrooms, loves smoky and citrus, comfortable cook, 30 minutes, feeds 2.
+> Kitchen: chicken thighs, a sweet potato, half a red onion, a lime, plain yogurt, honey, smoked paprika, cayenne, a bag of spinach. Method: air fryer.
+>
+> **Smoky hot-honey chicken with crisp sweet potato and lime yogurt.** Sticky, spicy chicken against a cold, sharp yogurt, with sweet potato that goes crisp at the edges. Paprika and cayenne go on the chicken before it cooks, honey goes on in the last 3 minutes so it glazes without burning, lime zest and juice go into the yogurt, and the spinach wilts in the hot basket for 1 minute at the end. Chicken is done at 165°F / 74°C.
+
+Sheffield is for making dinner. It follows what you tell it to avoid, and it is not medical
+or nutrition advice.
+
+## Using content-repurposer outside Claude Code
 
 The packaging here is Claude Code's — `.claude-plugin/`, `marketplace.json`, and
 `/plugin marketplace add` are its format, and no other tool reads them. The *payload* is
@@ -100,6 +148,9 @@ lifestyleos-marketplace/
 │       ├── content-reverse-engineer/
 │       ├── clip-cutter/              ← SKILL.md + scripts/clipcut.py
 │       └── carousel-builder/
+├── sheffield/                        ← a plugin
+│   ├── .claude-plugin/plugin.json
+│   └── skills/sheffield/SKILL.md
 ├── artifacts/                        ← shared non-plugin assets
 ├── NAMING.md                         ← naming conventions
 └── LICENSE
