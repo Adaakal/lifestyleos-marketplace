@@ -66,9 +66,11 @@ your kitchen reality (how confident you are, how much work you want a meal to be
 taste card and cooks from that card from then on. Nothing needs editing before you use it.
 The intake is the setup.
 
-**Use it in the Claude app (claude.ai, desktop or mobile).** Download
-`chef-it/skills/chef-it/SKILL.md` and upload it as a skill under Settings →
-Capabilities → Skills. Then say "Chef It" and send your ingredients.
+**Use it in the Claude app (claude.ai, desktop or mobile).** Download the
+Chef It Starter Pack from this repo's Releases page and follow `Start-Here.pdf`. In short:
+turn on code execution and file creation under Settings > Capabilities, go to Customize >
+Skills, tap +, then Create skill, then Upload a skill, and choose `chef-it-skill.zip`.
+Then say "chef it" and send your ingredients. Skills work on Claude's free plan.
 
 **Use it in Claude Code.**
 
