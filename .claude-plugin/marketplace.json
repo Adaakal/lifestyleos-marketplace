@@ -1,6 +1,6 @@
 {
   "name": "lifestyleos-marketplace",
-  "description": "Content and lifestyle-operations plugins for Claude Code — tools for turning raw material into research-validated, platform-ready output.",
+  "description": "Content and lifestyle-operations plugins for Claude Code \u2014 tools for turning raw material into research-validated, platform-ready output.",
   "owner": {
     "name": "Adaugo Akaluso"
   },
@@ -9,6 +9,11 @@
       "name": "content-repurposer",
       "source": "./content-repurposer",
       "description": "Turn one recording into research-validated clip packages, rendered cuts, and carousels."
+    },
+    {
+      "name": "chef-it",
+      "source": "./chef-it",
+      "description": "List or photograph what is in your kitchen, name a cooking method, get one creative meal that fits your taste."
     }
   ]
 }

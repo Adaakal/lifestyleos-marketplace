@@ -10,6 +10,7 @@ In Claude Code:
 ```
 /plugin marketplace add https://github.com/Adaakal/lifestyleos-marketplace
 /plugin install content-repurposer@lifestyleos-marketplace
+/plugin install chef-it@lifestyleos-marketplace
 ```
 
 ## Plugins
@@ -52,7 +53,61 @@ marked spots:
 
 Clip Cutter has one spot (your burn-in box color and font) and Carousel Builder has two (your Canva template ID and your byline), each marked `CUSTOMIZE THIS`.
 
-## Using it outside Claude Code
+### chef-it
+
+Chef It is a kitchen creative. You tell it what is in your kitchen, by typing a list or
+sending photos or a short video of the fridge, pantry or counter. You tell it how you want to cook: air
+fryer, one pan, grill, slow cooker, oven, no-cook, anything. It invents one meal you can
+make right now, with amounts, times and a doneness cue for every step.
+
+The first time you use it, it asks seven quick questions: how spicy you like it, how
+adventurous you are, allergies, how you eat, foods you won't touch, flavors you love, and
+your kitchen reality (how confident you are, how much work you want a meal to be, and who you usually feed). It turns your answers into a short
+taste card and cooks from that card from then on. Nothing needs editing before you use it.
+The intake is the setup.
+
+**Use it in the Claude app (claude.ai, desktop or mobile).** Download the
+Chef It Starter Pack from this repo's Releases page and follow `Start-Here.pdf`. In short:
+turn on code execution and file creation under Settings > Capabilities, go to Customize >
+Skills, tap +, then Create skill, then Upload a skill, and choose `chef-it-skill.zip`.
+Then say "chef it" and send your ingredients. Skills work on Claude's free plan.
+
+**Use it in Claude Code.**
+
+```
+/plugin marketplace add https://github.com/Adaakal/lifestyleos-marketplace
+/plugin install chef-it@lifestyleos-marketplace
+```
+
+Then `/chef-it:chef-it`, or just send ingredients and a cooking method.
+
+**Use it with any other AI tool.** Paste everything below the top block of `SKILL.md`
+into a system prompt or a project. It is plain English.
+
+What it does every time:
+
+- **Asks for your time on each run**, because a slow cooker day and an air fryer night are different.
+- **Writes steps for your actual appliance.** If your "crock pot" is an Instant Pot, you get Instant Pot buttons.
+- **Keeps "easy" easy.** If you said as easy as possible, nothing gets trimmed, cubed or grated unless the dish needs it.
+- **Sizes the meal to the ingredients** and tells you how many servings it makes.
+- **Reissues the full recipe when anything changes**, so there is only one version to cook from.
+- **Reads photos and video carefully.** It names what it can see, says what it is unsure of, and never invents an ingredient.
+- **Checks your allergies first**, including where allergens hide (wheat in soy sauce, fish in Worcestershire, nuts in pesto). If something in your kitchen conflicts with your card, it leaves it out and tells you.
+- **Gives one meal**, never a menu to choose from.
+- **Does not send you shopping.** It assumes only salt, pepper, cooking oil and water.
+- **Gives safe cooking temperatures** when the meal has meat, poultry, fish or eggs.
+
+A sample run (an illustration of the output, with a made-up taste card):
+
+> Taste card: spicy, surprise me, never shellfish, no pork, no mushrooms, loves smoky and citrus, comfortable cook, 30 minutes, feeds 2.
+> Kitchen: chicken thighs, a sweet potato, half a red onion, a lime, plain yogurt, honey, smoked paprika, cayenne, a bag of spinach. Method: air fryer.
+>
+> **Smoky hot-honey chicken with crisp sweet potato and lime yogurt.** Sticky, spicy chicken against a cold, sharp yogurt, with sweet potato that goes crisp at the edges. Paprika and cayenne go on the chicken before it cooks, honey goes on in the last 3 minutes so it glazes without burning, lime zest and juice go into the yogurt, and the spinach wilts in the hot basket for 1 minute at the end. Chicken is done at 165°F / 74°C.
+
+Chef It is for making dinner. It follows what you tell it to avoid, and it is not medical
+or nutrition advice.
+
+## Using content-repurposer outside Claude Code
 
 The packaging here is Claude Code's — `.claude-plugin/`, `marketplace.json`, and
 `/plugin marketplace add` are its format, and no other tool reads them. The *payload* is
@@ -100,6 +155,9 @@ lifestyleos-marketplace/
 │       ├── content-reverse-engineer/
 │       ├── clip-cutter/              ← SKILL.md + scripts/clipcut.py
 │       └── carousel-builder/
+├── chef-it/                        ← a plugin
+│   ├── .claude-plugin/plugin.json
+│   └── skills/chef-it/SKILL.md
 ├── artifacts/                        ← shared non-plugin assets
 ├── NAMING.md                         ← naming conventions
 └── LICENSE
